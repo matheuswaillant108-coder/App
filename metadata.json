@@ -1,0 +1,7 @@
+{
+  "name": "Meu Guarda-Roupa Inteligente",
+  "description": "Um companheiro diário que ajuda você a escolher o que vestir usando suas próprias roupas, com uma conversa amigável e aprendizado contínuo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
